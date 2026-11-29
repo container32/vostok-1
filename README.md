@@ -6,4 +6,4 @@ A Vostok-1 model for FlightGear that fixes some bugs (such as sound effects in n
 
 ## Installation
 
-See [Howto:Install_aircraft#Git_repository](https://wiki.flightgear.org/Howto:Install_aircraft#Git_repository) on FlightGear Wiki for instructions.
+See [Howto:Install_aircraft#Git_repository](https://wiki.flightgear.org/Howto:Install_aircraft#Git_repository) on FlightGear wiki for instructions.

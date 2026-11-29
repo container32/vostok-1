@@ -455,6 +455,7 @@ var crash=func(crash_message, crash_russian_message)
 			var window=screen.window.new();
 			if (window!=nil)
 			{
+				window.bg = [.0, .0, .0, .7];
 				window.fg = [.3, .5, .7, .9];
 				window.write(crash_message);
 				window.write(crash_russian_message);
@@ -480,6 +481,7 @@ var breakage=func(breakage_message, breakage_russian_message)
 		var window=screen.window.new();
 		if (window!=nil)
 		{
+			window.bg = [.0, .0, .0, .7];
 			window.fg = [.3, .5, .7, .9];
 			window.write(breakage_message);
 			window.write(breakage_russian_message);
